@@ -21,13 +21,15 @@ nav a {
  text-decoration: none;
  padding: 0.5rem 1.8rem;
   border-right: solid #593038 1px;
-  border-left: solid #593038 1px
+  border-left: solid #593038 1px;
+  font-size:16px
  }
  nav a:hover {
  background-color: #593038;
    color: #349A67;
    border-radius:0%;
    text-decoration-line: underline;
+   
  } 
 p {
   font-size:20px;
